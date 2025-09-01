@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator" id="calculator">
+        <div class="resize-handle"></div>
+        <div class="display">
+            <div class="history" id="history"></div>
+            <input type="text" id="result" disabled>
+        </div>
+        <div class="buttons">
+            <!-- Scientific functions row 1 -->
+            <button class="function" onclick="insertFunction('sin(')">sin</button>
+            <button class="function" onclick="insertFunction('cos(')">cos</button>
+            <button class="function" onclick="insertFunction('tan(')">tan</button>
+            <button class="function" onclick="insertFunction('log(')">log</button>
+            
+            <!-- Scientific functions row 2 -->
+            <button class="function" onclick="insertFunction('ln(')">ln</button>
+            <button class="function" onclick="insertFunction('sqrt(')">√</button>
+            <button class="function" onclick="insertPower()">x²</button>
+            <button class="function" onclick="insertFunction('pow(')">xʸ</button>
+            
+            <!-- Scientific functions row 3 -->
+            <button class="function" onclick="insertConstant('3.14159')">π</button>
+            <button class="function" onclick="insertConstant('2.71828')">e</button>
+            <button class="function" onclick="insert('(')">(</button>
+            <button class="function" onclick="insert(')')">)</button>
+            
+            <!-- Basic operations row 1 -->
+            <button class="clear" onclick="clearScreen()">C</button>
+            <button class="delete" onclick="deleteLast()">DEL</button>
+            <button onclick="insert('.')">.</button>
+            <button class="operator" onclick="insert('/')">/</button>
+            
+            <!-- Number pad -->
+            <button onclick="insert('7')">7</button>
+            <button onclick="insert('8')">8</button>
+            <button onclick="insert('9')">9</button>
+            <button class="operator" onclick="insert('*')">×</button>
+            
+            <button onclick="insert('4')">4</button>
+            <button onclick="insert('5')">5</button>
+            <button onclick="insert('6')">6</button>
+            <button class="operator" onclick="insert('-')">-</button>
+            
+            <button onclick="insert('1')">1</button>
+            <button onclick="insert('2')">2</button>
+            <button onclick="insert('3')">3</button>
+            <button class="operator" onclick="insert('+')">+</button>
+            
+            <button onclick="insert('0')">0</button>
+            <button onclick="insert('00')">00</button>
+            <button class="equal" onclick="calculate()" colspan="2">=</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
